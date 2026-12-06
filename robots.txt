@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saichand-cpu.github.io/sidharth-model-portfolio/sitemap.xml
